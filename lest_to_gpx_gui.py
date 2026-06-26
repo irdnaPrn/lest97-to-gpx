@@ -55,7 +55,7 @@ def convert_to_gpx(input_file, interval=4):
     output_file = input_file.rsplit(".", 1)[0] + ".gpx"
 
     try:
-        with open(input_file, encoding="utf-8") as f:
+        with open(input_file, encoding="utf-8-sig") as f:
             lines = f.readlines()
     except FileNotFoundError:
         print(f"Faili {input_file} ei leitud.")
