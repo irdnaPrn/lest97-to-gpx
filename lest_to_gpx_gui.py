@@ -46,7 +46,7 @@ def choose_file():
     root.withdraw()  # Peidab põhikuva
     file_path = filedialog.askopenfilename(
         title="Vali sisendfail",
-        filetypes=[("Text Files", ".txt, .csv")]
+        filetypes=[("Text Files", "*.txt *.csv")]
     )
     return file_path
 
