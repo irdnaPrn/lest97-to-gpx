@@ -67,8 +67,8 @@ def convert_to_gpx(input_file, interval=4):
 
     if not base_time:
         # Kui kuupäev puudub → kasuta praegust Eesti aega
-        base_time = datetime.datetime.utcnow() + datetime.timedelta(hours=2)
-        print(f"Kuupäeva ei leitud, kasutame praegust aega (Eesti): {base_time}")
+        base_time = datetime.datetime.now(datetime.UTC) + datetime.timedelta(hours=2)
+        print(f"Kuupäeva ei leitud, kasutame praegust aega (Eesti): {base_time.strftime("%d.%m.%y %H:%M")}")
 
     # Teised read: punktid
     points = []
